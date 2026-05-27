@@ -1,0 +1,6 @@
+{
+  "name": "Usability Testing Studio & Analysis",
+  "description": "Interactive platform to design usability test plans, simulate and moderate testing sessions, record feedback, and generate automated AI reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
